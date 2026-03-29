@@ -1,0 +1,8 @@
+altair==5.5.0
+joblib==1.5.2
+numpy==2.3.3
+pandas==2.3.2
+scikit-learn==1.7.2
+streamlit==1.49.1
+torch==2.8.0
+xgboost==1.7.6
